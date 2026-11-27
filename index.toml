@@ -1638,7 +1638,7 @@ hash = "6e30cf8a94abc9d526522a4710c43fd5c9efb06193a02973d6b5b84c0ce4c0f5"
 
 [[files]]
 file = "config/mods_whitelist.txt"
-hash = "818f9e8de83669acb674875c9841cff40b5cc4af8ad251dd76c1a77dd0bcbcdd"
+hash = "58732224d5cd981b6ce4f68011bd8603969f46e84a6d66011245c6af9f2c286e"
 
 [[files]]
 file = "config/moldraw.yaml"
@@ -65807,10 +65807,6 @@ hash = "cff8c3426a77f9e7412262b6d79e423979eff3831e010b3b1ea9677e1ecd74cd"
 [[files]]
 file = "mods/CraftPresence-2.7.1+1.20.1-forge.jar"
 hash = "ace7656dcf8878cf05e02b2691eccb5163fe9de94424fe83008901a9cd0679a7"
-
-[[files]]
-file = "mods/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar"
-hash = "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e"
 
 [[files]]
 file = "mods/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar"
