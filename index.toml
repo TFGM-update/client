@@ -874,7 +874,7 @@ hash = "bf87a99bde4ec7b6c3a6787fae22c464ac8befcfa1f63cde70e91b4fc488a0b8"
 
 [[files]]
 file = "config/fancymenu/customization/gui_main_menu_beneath.txt"
-hash = "f82a1d9e38f8457df0a815d4aca4f16664473461d8acd99a614e4a3b3e2edf75"
+hash = "19cd79113f5a42059b1d410582f3cf1644b58aff51a437a515e8db3933158f8c"
 
 [[files]]
 file = "config/fancymenu/customization/gui_pause_menu.txt"
