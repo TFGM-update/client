@@ -65745,16 +65745,6 @@ file = "kubejs/startup_scripts/wan_ancient_beasts/constants.js"
 hash = "1bf3ca0229dc0865e993f77325232950b5c81219bb073f204d4386809f85b343"
 
 [[files]]
-file = "mods/.index/cupboard.pw.toml"
-hash = "51c3951bc88e2f6c00ad3d8740af515603f2317dd1f9e9e170b379142bf296e9"
-metafile = true
-
-[[files]]
-file = "mods/.index/farsight.pw.toml"
-hash = "63c68ec044013e8677e7392e1a0b7654304618b63071389f36f9401515079f9d"
-metafile = true
-
-[[files]]
 file = "mods/AE2NetworkAnalyzer-1.20-1.0.6-forge.jar"
 hash = "9c10ab288402b6a01815d58029298fc56dd482f045511ad35104b17e9b6c4393"
 
