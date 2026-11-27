@@ -1,0 +1,13 @@
+name = "TFGM"
+author = "TFGM-update"
+version = "0.13.17"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3a48d6f071cd71c10b3f91b15b0ffc6bb258a400e479fe40daba8b8c3edaef3f"
+
+[versions]
+forge = "47.4.13"
+minecraft = "1.20.1"
