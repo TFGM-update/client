@@ -1637,6 +1637,10 @@ file = "config/modernfix-mixins.properties"
 hash = "6e30cf8a94abc9d526522a4710c43fd5c9efb06193a02973d6b5b84c0ce4c0f5"
 
 [[files]]
+file = "config/mods_whitelist.txt"
+hash = "0f3f9508c8d9f48df27ff5cb6ed01679eceeb5e55f7b343a622f517bd9d372c5"
+
+[[files]]
 file = "config/moldraw.yaml"
 hash = "95dba2d62a59764a3e8681ad9fe4408b9975a75224b3b9c539c891c2d3a5bd1f"
 
@@ -65743,6 +65747,10 @@ hash = "bf4e34480cd3bccf9290602cbe7ef8dba0654519647ee4a0cbbaa1b068b64715"
 [[files]]
 file = "kubejs/startup_scripts/wan_ancient_beasts/constants.js"
 hash = "1bf3ca0229dc0865e993f77325232950b5c81219bb073f204d4386809f85b343"
+
+[[files]]
+file = "launch.ps1"
+hash = "9df8bb4bad0a93305ea0be234cd18d74ea772b5570360da4ceed9f64e6098916"
 
 [[files]]
 file = "mods/AE2NetworkAnalyzer-1.20-1.0.6-forge.jar"
