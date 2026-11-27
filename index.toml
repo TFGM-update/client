@@ -1158,7 +1158,7 @@ hash = "ad7368feb8c8dbf8a8005fcb51558c6f807cc32f49ceec38003a0a655105bb9c"
 
 [[files]]
 file = "config/farsight.json"
-hash = "bfe53c81ddb68dcdf1f86af3db4bac269b4e5e32513a1a635595831dfeeda662"
+hash = "0e1b7de1f6dcf50ead7d13b787f4d4c4d31a017ec9a75244554bfdc9c4d61363"
 
 [[files]]
 file = "config/fastbench.cfg"

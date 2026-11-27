@@ -2,7 +2,7 @@
   "maxRenderDistance": {
     // Maximum allowed render distance, changes require a game restart. 
     // Default 64
-    "maxRenderDistance": 64
+    "maxRenderDistance": 32
   },
 
   "chunkPreview": {
