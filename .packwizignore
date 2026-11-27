@@ -1,6 +1,6 @@
 packwiz.exe
 update_pack.bat
-config/embeddium-options.json
-config/iris.properties
+config/*-options.json
+config/oculus.properties
 config/xaero*
 .gitattributes

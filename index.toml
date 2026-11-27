@@ -321,10 +321,6 @@ file = "config/computercraft-client.toml"
 hash = "74a4490a9e22547861cccba0a9cf729be26b2a482ca3fd2c694ea0f4d08e77f2"
 
 [[files]]
-file = "config/configuration-options.json"
-hash = "0b68a3b324f4a172d577a10446593b8f64f38e37199c928b0fc5aee152baee00"
-
-[[files]]
 file = "config/constructionwand-client.toml"
 hash = "49dab16d69ef53b3846431d403918762dc0b22a4efba307c80894eeec64a1118"
 
@@ -1673,10 +1669,6 @@ file = "config/notenoughanimations.json"
 hash = "97e4d9ea7e4d3e9dacd52d12517aa434d6fb34505988bf243701dc631f4f8b7a"
 
 [[files]]
-file = "config/oculus.properties"
-hash = "b25499811797fcdf3b2a949c991e242a6b4f6484cbfd28a975c8b26666ff1d2f"
-
-[[files]]
 file = "config/packetfixer.properties"
 hash = "aeaf9b3a1a584d462fa39802c0df3b4697305341342d5d3370b568bd7dac5cf8"
 
@@ -2027,10 +2019,6 @@ hash = "b2de0596f9831c5005a259c653b0828655ba003c70dd8ac13fe205a3a956da1d"
 [[files]]
 file = "config/sns-common.toml"
 hash = "1153bc4d5167234e7fc6967bf23881ed9bc172f3a93f33baa52840be2c46c041"
-
-[[files]]
-file = "config/sodium-extra-options.json"
-hash = "d77be1c5a7bd58ab7f6710f8d8abe323ceacc0bacc034c108a0e1d780a2266a2"
 
 [[files]]
 file = "config/sodium-extra.properties"
