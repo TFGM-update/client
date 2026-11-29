@@ -1634,7 +1634,7 @@ hash = "6e30cf8a94abc9d526522a4710c43fd5c9efb06193a02973d6b5b84c0ce4c0f5"
 
 [[files]]
 file = "config/mods_whitelist.txt"
-hash = "d2a10fdc059bdc107d29258c46be6d8c23ac815aea79473dab5c4852fb4dce8b"
+hash = "8120c737bb5412d72275ce7a6689dd0a56bbd39f9fc7d615cedd815d042f256d"
 
 [[files]]
 file = "config/moldraw.yaml"
@@ -66059,10 +66059,6 @@ hash = "c949a0bfa841c04aeeabc292b08c5dfc3f8c281fb81154091e851f56d4d02a63"
 [[files]]
 file = "mods/alekiNiftyShips-FORGE-1.20.1-1.0.14.jar"
 hash = "cc77374010d9e951219a05a904062f1a3bf411dc58275ab06543984aa0048254"
-
-[[files]]
-file = "mods/alltheleaks-1.1.4+1.20.1-forge.jar"
-hash = "fb72063a7d17df97740d24355444ef2f95eab97728e1256c639bb432c61b7716"
 
 [[files]]
 file = "mods/alltheleaks-1.1.6-1.20.1-forge.jar"
